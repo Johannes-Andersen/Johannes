@@ -34,7 +34,7 @@
     "@astrojs/check": "0.9.12",
     "@astrojs/cloudflare": "14.4.10",
     "@astrojs/sitemap": "3.7.7",
-    "@atproto/lex": "0.8.0",
+    "@atproto/lex": "0.8.2",
     "@atproto/lex-password-session": "0.3.9",
     "@tailwindcss/vite": "4.3.5",
     "astro": "7.4.14",
